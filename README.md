@@ -1,26 +1,22 @@
-# Arbitrary Waveform Excitation for OpenFDTD
+# OpenFDTD Arbitrary Waveform Excitation
 
-This repository provides the source-code modification,
-example waveform data, and validation models used in the paper
+This repository contains the modifications used in:
 
 "Implementation and Validation of an Arbitrary Waveform
-Excitation Function for OpenFDTD Through Feed-Point and
-Radiation Analyses"
+Excitation Function for OpenFDTD Through Feed-Point
+and Radiation Analyses"
 
-## Modified file
-
+Modified source file:
 - sol/vfeed.c
 
-## Features
+Configuration files:
+- WF0.ofd
+- WF2.ofd
 
-- Differential Gaussian (WF0)
-- Gaussian (WF1)
-- User-defined waveform (WF2)
+Notes:
+The arbitrary waveform used in the paper was generated
+externally and is not currently included in this repository.
 
-## Reproducibility
-
-1. Download the official OpenFDTD source code.
-2. Replace sol/vfeed.c with the supplied version.
-3. Rebuild the executable.
-4. Run the example dipole model.
-5. Compare the results with the reference data.
+Users can reproduce the implementation by applying the
+modified vfeed.c to the corresponding OpenFDTD source code
+and rebuilding the executable.
